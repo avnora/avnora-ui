@@ -1,0 +1,25 @@
+#!/usr/bin/env node
+
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { Tokens } from './core/Tokens.js';
+
+const rootDir = path.dirname(fileURLToPath(import.meta.url));
+const cmd = process.argv[2] || 'help';
+
+switch (cmd) {
+  case 'test': {
+    console.log('\nAVNORA AvnoraUI Test Runner\n' + '─'.repeat(52));
+    const res = spawnSync('node', ['--test', path.join(rootDir, 'tests', 'UiTest.js')], { stdio: 'inherit' });
+    process.exit(res.status ?? 0);
+  }
+  case 'tokens':
+    console.log(JSON.stringify(Tokens, null, 2));
+    break;
+  case 'about':
+    console.log(`\nAVNORA AvnoraUI v1.0.0\n${'─'.repeat(52)}\n  Tagline: Engineering What's Next.\n  Themes:  dark, light\n`);
+    break;
+  default:
+    console.log(`\nAVNORA AvnoraUI CLI\n${'─'.repeat(52)}\n  Usage: node avnora <test|tokens|about>\n`);
+}

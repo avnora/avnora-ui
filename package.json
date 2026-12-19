@@ -1,0 +1,14 @@
+{
+  "name": "@avnora/ui",
+  "version": "1.0.0",
+  "description": "AvnoraUI — Shared cross-platform UI component ecosystem for AVNORA.",
+  "type": "module",
+  "main": "./core/index.js",
+  "scripts": {
+    "test": "node avnora test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
