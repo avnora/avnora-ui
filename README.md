@@ -1,9 +1,38 @@
-# AvnoraUI
+# About AvnoraUI
 
-**Shared cross-platform UI component ecosystem** for **AVNORA** — *Engineering What's Next.*
+> **Note:** This repository contains the shared UI layer used by AvnoraJavaScript and AvnoraMobile applications. Start with the [Quick Start](#quick-start) to use the components.
 
-Provides official AVNORA design tokens (`Tokens`) and zero-dependency UI primitives (`UI.button`, `UI.badge`, `UI.card`, `UI.input`, `UI.alert`, `UI.table`) shared across **AvnoraJS** and **AvnoraMobile**.
+**AvnoraUI is the design system and UI component toolkit for building ambitious Avnora applications.**
+
+It provides official Avnora design tokens and zero-dependency UI primitives shared across Avnora applications.
+
+---
+
+## Quick Start
 
 ```sh
 npm test
 ```
+
+## Core Capabilities
+
+- **Design Tokens:** Official dark and light themes, colors, typography, product accents, and spacing.
+- **Components:** `UI.button`, `UI.badge`, `UI.card`, `UI.input`, `UI.alert`, and `UI.table`.
+- **Shared Layer:** Consistent visual language across AvnoraJS and AvnoraMobile.
+- **Zero Dependencies:** Lightweight primitives that work in browsers and cross-platform runtimes.
+- **Application Structure:** Standard model and middleware entrypoints for framework integration.
+
+## Project Structure
+
+```text
+app/
+  models/            Shared model primitives
+  middlewares/       Middleware integration helpers
+core/                Components, tokens, and exports
+migrations/          Initial settings migration
+tests/               UI tests
+```
+
+## License
+
+MIT ? see [LICENSE](LICENSE).
