@@ -1,45 +1,39 @@
-<p align="center" style="margin: 64px 0 80px;">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
-    <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
-  </picture>
-</p>
+[![Avnora Logo](https://raw.githubusercontent.com/avnora/.github/main/profile/assets/logo.svg)](https://github.com/avnora/avnora-ui)
 
 ## About AvnoraUI
 
-> **Note:** This repository contains the shared UI layer used by AvnoraJavaScript and AvnoraMobile applications. Start with the [Quick Start](#quick-start) to use the components.
+> **Note:** This repository contains the core code of the AvnoraUI framework. If you want to build an application using AvnoraUI, visit the main [AvnoraUI repository](https://github.com/avnora/avnora-ui).
 
-**AvnoraUI is the design system and UI component toolkit for building ambitious Avnora applications.**
+AvnoraUI is a full-stack UI framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. AvnoraUI gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
 
-It provides official Avnora design tokens and zero-dependency UI primitives shared across Avnora applications.
+- [Simple, fast routing engine](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#routing)
+- Expressive [request validation](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#validation)
+- Multiple back-ends for [session](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#sessions) and [cache](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#cache) storage
+- Expressive, intuitive [database ORM](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#models)
+- Database agnostic [schema migrations](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#migrations)
+- [Robust background job processing](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#queues)
+- [Concurrent task management](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#tasks)
+- [Real-time event broadcasting](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#broadcasting)
+- Modern full-stack frontend integration
 
----
+AvnoraUI is accessible, yet powerful, providing tools needed for large, robust applications. A superb combination of simplicity, elegance, and innovation gives you a complete toolset required to build any application with which you are tasked.
 
-## Quick Start
+## Learning AvnoraUI
 
-```sh
-npm test
-```
+AvnoraUI has extensive and thorough [documentation](https://github.com/avnora/avnora-ui/blob/main/DOCS.md), making it a breeze to get started with the framework. If you're new to AvnoraUI, start with the [Quick Start](https://github.com/avnora/avnora-ui/blob/main/DOCS.md#quick-start).
 
-## Core Capabilities
+## Contributing
 
-- **Design Tokens:** Official dark and light themes, colors, typography, product accents, and spacing.
-- **Components:** `UI.button`, `UI.badge`, `UI.card`, `UI.input`, `UI.alert`, and `UI.table`.
-- **Shared Layer:** Consistent visual language across AvnoraJS and AvnoraMobile.
-- **Zero Dependencies:** Lightweight primitives that work in browsers and cross-platform runtimes.
-- **Application Structure:** Standard model and middleware entrypoints for framework integration.
+We welcome bug reports and feature ideas as [issues](https://github.com/avnora/avnora-ui/issues). This repository doesn't accept pull requests from outside contributors. Instead, once the Avnora team approves an issue, an agent makes the change and opens the pull request.
 
-## Project Structure
+## Code of Conduct
 
-```text
-app/
-  models/            Shared model primitives
-  middlewares/       Middleware integration helpers
-core/                Components, tokens, and exports
-migrations/          Initial settings migration
-tests/               UI tests
-```
+In order to ensure that the Avnora community is welcoming to all, please review and abide by the [Code of Conduct](https://github.com/avnora/.github/blob/main/CODE_OF_CONDUCT.md).
+
+## Security Vulnerabilities
+
+Please review [our security policy](https://github.com/avnora/avnora-ui/security/policy) on how to report security vulnerabilities.
 
 ## License
 
-MIT ? see [LICENSE](LICENSE).
+AvnoraUI is open-sourced software licensed under the [MIT license](https://github.com/avnora/avnora-ui/blob/main/LICENSE).
